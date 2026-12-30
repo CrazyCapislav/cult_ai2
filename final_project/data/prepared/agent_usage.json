@@ -1,0 +1,21 @@
+{
+ "per_dialog_all": {
+  "lite_in": 37.6,
+  "lite_cached": 525.0,
+  "lite_out": 28.9,
+  "pro_in": 447.7,
+  "pro_cached": 334.4,
+  "pro_out": 47.5
+ },
+ "per_dialog_answered": {
+  "lite_in": 37.4,
+  "lite_cached": 525.0,
+  "lite_out": 29.6,
+  "pro_in": 680.1,
+  "pro_cached": 522.5,
+  "pro_out": 75.2
+ },
+ "share_answer": 0.6,
+ "share_handoff": 0.15,
+ "n_dialogs": 60
+}
