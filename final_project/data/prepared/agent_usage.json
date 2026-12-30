@@ -2,18 +2,18 @@
  "per_dialog_all": {
   "lite_in": 37.6,
   "lite_cached": 525.0,
-  "lite_out": 28.9,
-  "pro_in": 447.7,
-  "pro_cached": 334.4,
-  "pro_out": 47.5
+  "lite_out": 29.0,
+  "pro_in": 361.0,
+  "pro_cached": 439.8,
+  "pro_out": 49.0
  },
  "per_dialog_answered": {
-  "lite_in": 37.4,
+  "lite_in": 37.6,
   "lite_cached": 525.0,
-  "lite_out": 29.6,
-  "pro_in": 680.1,
-  "pro_cached": 522.5,
-  "pro_out": 75.2
+  "lite_out": 29.7,
+  "pro_in": 559.6,
+  "pro_cached": 639.1,
+  "pro_out": 76.4
  },
  "share_answer": 0.6,
  "share_handoff": 0.15,

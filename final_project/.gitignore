@@ -1,0 +1,5 @@
+chat_queue.jsonl
+__pycache__/
+venv/
+.venv/
+secret.txt
